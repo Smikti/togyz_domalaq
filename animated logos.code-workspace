@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../gambit/MetaMentor/animated logos"
+		},
+		{
+			"path": "../gambit/MetaMentor/Images"
+		},
+		{
+			"path": "../gambit/MetaMentor/panel"
+		},
+		{
+			"path": "../gambit/MetaMentor/practices"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "practices"
+	}
+}
